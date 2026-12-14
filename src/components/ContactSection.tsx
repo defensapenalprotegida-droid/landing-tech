@@ -255,7 +255,7 @@ const ContactSection = () => {
                   </h3>
 
                   <p className="font-body text-legal-primary font-semibold text-lg">
-                    +56 9 9533 6140 - +56 9 6641 6504
+                    +56 9 9533 6140
                   </p>
 
                   <p className="font-body text-sm text-muted-foreground mt-1">

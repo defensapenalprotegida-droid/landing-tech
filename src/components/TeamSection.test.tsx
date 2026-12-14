@@ -40,13 +40,13 @@ describe("TeamSection (vista de detalle)", () => {
 
   it("abre el detalle de la persona sobre la que se hizo clic, no siempre el primero", () => {
     render(<TeamSection />);
-    const kony = TEAM.find((m) => m.slug === "kony-pedreros")!;
+    const ivan = TEAM.find((m) => m.slug === "ivan-marivil")!;
 
     fireEvent.click(
-      screen.getByRole("button", { name: `Ver detalle de ${kony.name}` }),
+      screen.getByRole("button", { name: `Ver detalle de ${ivan.name}` }),
     );
 
-    expect(screen.getByText(kony.bio)).toBeInTheDocument();
+    expect(screen.getByText(ivan.bio)).toBeInTheDocument();
     expect(screen.queryByText(TEAM[0].bio)).toBeNull();
   });
 });

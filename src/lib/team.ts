@@ -70,7 +70,6 @@ export const TEAM: TeamMember[] = [
     bio: "José Pereira se incorporó al estudio en 2025. Su práctica se enfoca en la asesoría de personas y empresas en materias civiles, comerciales, societarias, contractuales e inmobiliarias, con especial atención a la prevención de contingencias y al diseño de soluciones jurídicas claras y eficientes.",
     formacion: ["Abogado, Universidad Diego Portales, 2022."],
     contacto: {
-      telefono: "+56 9 6641 6504",
       correo: "jpereirav.abogado@gmail.com",
       linkedin: "https://linkedin.com/in/josepereirav/",
     },
@@ -93,20 +92,6 @@ export const TEAM: TeamMember[] = [
       telefono: "+56 2 2391 2030",
       correo: "fabiangomezretamal@gmail.com",
       linkedin: "https://linkedin.com/in/fabian-gomez-retamal/",
-    },
-  },
-  {
-    slug: "marta-garasa",
-    name: "Marta Garasa G.",
-    role: "Asociada",
-    image: "/equipo/marta-garasa.webp",
-    areas: ["Derecho de Familia", "Derecho Penal", "Solución de controversias"],
-    bio: "Marta Garasa se incorporó al estudio en 2024. Su práctica se enfoca en litigios de familia y penales, incluyendo asuntos de especial complejidad y alta sensibilidad. Entrega una asesoría estratégica, cercana y comprometida con la protección de los intereses de cada cliente.",
-    formacion: ["Abogada, Universidad Bolivariana, 2022."],
-    contacto: {
-      telefono: "+56 9 8668 5396",
-      correo: "garasa.abogada@gmail.com",
-      linkedin: "https://linkedin.com/in/marta-garasa-ab8981124/",
     },
   },
   {
@@ -156,24 +141,6 @@ export const TEAM: TeamMember[] = [
       telefono: "+56 9 3032 1703",
       correo: "abogadoivanmarivil@gmail.com",
       linkedin: "https://www.linkedin.com/in/ivan-marivil-43b2351bb/",
-    },
-  },
-  {
-    slug: "kony-pedreros",
-    name: "Kony Pedreros G.",
-    role: "Asesora externa",
-    image: "/equipo/kony-pedreros.webp",
-    areas: ["Fraude bancario", "Delitos económicos", "Ciberdelitos"],
-    bio: "Kony Pedreros se incorporó al estudio jurídico en 2024 como asesora externa. Ingeniera en Informática, aporta una mirada técnica especializada en fraude bancario, delitos económicos y ciberdelitos. Su labor se orienta al análisis de antecedentes digitales y transacciones, la identificación de patrones de fraude y el apoyo técnico en asuntos que requieren integrar criterios informáticos y jurídicos.",
-    formacion: [
-      "Ingeniera en Informática, Universidad Tecnológica de Chile INACAP, 2020.",
-      "Diplomado en Gestión Ágil de Proyectos, Pontificia Universidad Católica de Chile, 2024.",
-      "Diplomado en Transformación de Empresas, Pontificia Universidad Católica de Chile, 2023.",
-    ],
-    contacto: {
-      telefono: "+56 9 6499 4292",
-      correo: "konypedreros@gmail.com",
-      linkedin: "https://www.linkedin.com/in/kony-pedreros-gonz%C3%A1lez/",
     },
   },
 ];
